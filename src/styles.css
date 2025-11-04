@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+input[type="text"]{
+    border: 2px solid black;
+}
+
+body{
+    background: linear-gradient(to right, #2563eb, #93c5fd);
+}
+
+h2, p{
+    color:white;
+}
+
+h2{
+    margin-top: 1.5rem;
+    font-size: 3rem;
+}
+
+div.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;    
+}
+
+.top-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+button{
+    padding: 10px 25px;
+    border-radius: 15px;
+    font-weight:700;
+    cursor: pointer;
+    color: white;
+    background-color: #3498db;
+
+}
+
+div#topparent{
+    display:flex;
+    gap: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+svg{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+div#searchbar{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    width: 180px;
+    padding: 1rem;
+    margin-right: 10px;
+    border-radius: 15px;
+}
+
+.weather-card, .error-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+div#error-card{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.temp-main {
+    font-size: 72px;
+    font-weight: 700;
+    color: #667eea;
+    margin: 20px 0;
+    margin-top: 10px;
+}
+
+.temp-unit {
+    font-size: 32px;
+    color: #999;
+}
+
+.temp-range {
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.temp-item {
+    flex: 1;
+}
+
+.temp-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #999;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.temp-value {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+}
+
+.temp-min {
+    color: #3498db;
+}
+
+.temp-max {
+    color: #e74c3c;
+}
+
+.description {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.location {
+    font-size: 14px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hidden{
+    display:none;
+}
